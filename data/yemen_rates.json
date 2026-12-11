@@ -2,8 +2,8 @@
   "_note": "Auto-generated daily by the 'Daily rates and Telegram post' workflow. Do not edit by hand.",
   "source": "الريال اليمني اليوم",
   "source_url": "https://ye-rial.com",
-  "date": "2026-12-10",
-  "updated": "2026-12-10T06:00:16Z",
+  "date": "2026-12-11",
+  "updated": "2026-12-11T00:00:22Z",
   "sanaa": {
     "usd": {
       "buy": 530.0,
@@ -14,23 +14,23 @@
       "sell": 140.2
     },
     "gold_gram_21": {
-      "buy": 59000.0,
-      "sell": 62500.0
+      "buy": 59100.0,
+      "sell": 61000.0
     },
     "gold_pound": {
       "buy": 475000.0,
-      "sell": 478000.0
+      "sell": 481000.0
     },
     "prev": {
       "usd": {
         "buy": 530.0,
         "sell": 533.0,
-        "date": "2026-12-09"
+        "date": "2026-12-10"
       },
       "sar": {
         "buy": 139.5,
         "sell": 140.2,
-        "date": "2026-12-09"
+        "date": "2026-12-10"
       }
     }
   },
@@ -45,22 +45,22 @@
     },
     "gold_gram_21": {
       "buy": 171000.0,
-      "sell": 191000.0
+      "sell": 193000.0
     },
     "gold_pound": {
-      "buy": 1383550.0,
-      "sell": 1424850.0
+      "buy": 1385800.0,
+      "sell": 1426800.0
     },
     "prev": {
       "usd": {
         "buy": 1568.0,
         "sell": 1579.0,
-        "date": "2026-12-09"
+        "date": "2026-12-10"
       },
       "sar": {
         "buy": 410.0,
         "sell": 413.0,
-        "date": "2026-12-09"
+        "date": "2026-12-10"
       }
     }
   },
