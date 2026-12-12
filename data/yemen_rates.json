@@ -2,8 +2,8 @@
   "_note": "Auto-generated daily by the 'Daily rates and Telegram post' workflow. Do not edit by hand.",
   "source": "الريال اليمني اليوم",
   "source_url": "https://ye-rial.com",
-  "date": "2026-12-11",
-  "updated": "2026-12-11T19:30:20Z",
+  "date": "2026-12-12",
+  "updated": "2026-12-12T05:30:29Z",
   "sanaa": {
     "usd": {
       "buy": 530.0,
@@ -25,12 +25,12 @@
       "usd": {
         "buy": 530.0,
         "sell": 533.0,
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       "sar": {
         "buy": 139.5,
         "sell": 140.2,
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     }
   },
@@ -55,14 +55,14 @@
       "usd": {
         "buy": 1568.0,
         "sell": 1579.0,
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       "sar": {
         "buy": 410.0,
         "sell": 413.0,
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     }
   },
-  "last_posted": "2026-12-11"
+  "last_posted": "2026-12-12"
 }
